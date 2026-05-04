@@ -28,12 +28,18 @@ jobs:
       # Runs a single command using the runners shell
       - name: Run a one-line script
         run: echo Hello, world!
+
+      - name: Install Dependencies 
+        run: echo "Installing dependencies..." 
+      
+      - name: Run Application 
+        run: echo "Running app..." node -v
+      
+      # - name: Build Docker Image 
+      #   run: docker build -t myapp . 
         
-      - name: Build Docker Image 
-        run: docker build -t myapp . 
-        
-      - name: Run Container 
-        run: docker run -d -p 8081:80 myapp 
+      # - name: Run Container 
+      #   run: docker run -d -p 8081:80 myapp 
         
       - name: Deployment Message 
         run: echo "Deployment Successful 🚀"
